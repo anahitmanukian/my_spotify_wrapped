@@ -1,36 +1,53 @@
-🎵 Spotify Wrapped – Personal Data Analysis Project
+# 🎧 My Spotify Wrapped — Personal Listening Data Analysis
 
-This project analyzes my personal Spotify listening data to uncover patterns in music preferences and listening behavior.
-The goal was to practice data exploration, cleaning, and visualization while transforming raw data into meaningful insights.
+**My Spotify Wrapped** is a personal data analysis project that explores my Spotify listening history.  
+This repository demonstrates how to load, clean, visualize, and interpret your personal Spotify data — similar to Spotify’s annual “Wrapped” — using Python and popular data science tools.
 
-🔍 Key Questions Explored
+---
 
-The analysis focuses on questions such as:
+## 🔍 Project Overview
 
-Which artists, tracks, and genres were listened to the most?
+This project answers questions like:
 
-How does listening behavior change over time?
+- Which artists and tracks did I listen to the most?
+- How did my listening behavior change over time?
+- What genres or patterns can we uncover from raw streaming data?
 
-What patterns emerge in listening frequency and preferences?
+It’s a great example of exploratory data analysis (EDA) and dealing with real-world JSON data exported from a streaming platform.
 
-Which tracks dominate total listening time?
+---
 
-🛠 Tools & Technologies
+## 🚀 Features
 
-Python
+- 👍 Exploratory data analysis of Spotify listening history  
+- 📊 Visualizations of top artists, tracks, and listening trends  
+- 🧠 Insights into personal music preferences  
+- 🧪 Jupyter Notebooks for interactive analysis
 
-pandas & NumPy for data manipulation
+---
 
-matplotlib & seaborn for data visualization
+## 🛠️ Tools & Technologies
 
-Jupyter Notebook for exploratory analysis
+This project uses:
 
-📈 Analysis Highlights
+- **Python** — core programming language  
+- **pandas & NumPy** — data manipulation  
+- **matplotlib & seaborn** — visualizations  
+- **Spotipy** — Spotify API access (for extended features, not required for data analysis)  
+- **Jupyter Notebook** — main analysis environment :contentReference[oaicite:1]{index=1}
 
-Cleaned and preprocessed raw Spotify data
+---
 
-Performed exploratory data analysis (EDA) to identify trends and patterns
+## 📁 Repository Contents
 
-Visualized listening habits using charts and summary statistics
+| File | Description |
+|------|-------------|
+| `spotify_wrapped_analysis.ipynb` | Main notebook with EDA & visualizations |
+| `my_following_analysis.ipynb` | Optional: analysis of followed artists |
+| `requirements.txt` | Python dependencies |
+| `.gitignore` | Files to exclude from Git tracking |
 
-Extracted insights about music preferences and listening behavior
+---
+
+
+
